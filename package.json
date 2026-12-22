@@ -1,0 +1,23 @@
+{
+  "name": "lab-report-reader",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "accuracy": "tsx scripts/accuracy.ts"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.296"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5",
+    "vitest": "^4.1.12"
+  }
+}

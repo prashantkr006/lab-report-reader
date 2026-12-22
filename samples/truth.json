@@ -1,0 +1,548 @@
+{
+ "01-simple-grid": {
+  "split": "dev",
+  "note": "",
+  "product": "Vanilla Whey Protein",
+  "lot": "VW-24117",
+  "rows": [
+   {
+    "test": "Protein",
+    "result": "25.3",
+    "unit": "g/serving",
+    "limit": "NLT 24 g/serving",
+    "page": 1
+   },
+   {
+    "test": "Moisture",
+    "result": "4.1",
+    "unit": "%",
+    "limit": "NMT 6.0 %",
+    "page": 1
+   },
+   {
+    "test": "Lead",
+    "result": "0.012",
+    "unit": "ppm",
+    "limit": "NMT 0.5 ppm",
+    "page": 1
+   },
+   {
+    "test": "Total Plate Count",
+    "result": "<10",
+    "unit": "CFU/g",
+    "limit": "NMT 10,000 CFU/g",
+    "page": 1
+   },
+   {
+    "test": "Salmonella",
+    "result": "Negative",
+    "unit": "",
+    "limit": "Negative/25 g",
+    "page": 1
+   }
+  ]
+ },
+ "02-unit-column": {
+  "split": "dev",
+  "note": "",
+  "product": "Ashwagandha Capsules 60ct",
+  "lot": "ASH0926B",
+  "rows": [
+   {
+    "test": "Arsenic (As)",
+    "result": "0.041",
+    "unit": "ug/g",
+    "limit": "1.5",
+    "page": 1
+   },
+   {
+    "test": "Cadmium (Cd)",
+    "result": "0.018",
+    "unit": "ug/g",
+    "limit": "0.5",
+    "page": 1
+   },
+   {
+    "test": "Lead (Pb)",
+    "result": "0.62",
+    "unit": "ug/g",
+    "limit": "0.5",
+    "page": 1
+   },
+   {
+    "test": "Mercury (Hg)",
+    "result": "ND",
+    "unit": "ug/g",
+    "limit": "0.3",
+    "page": 1
+   }
+  ]
+ },
+ "03-lod-loq": {
+  "split": "dev",
+  "note": "",
+  "product": "Hemp Oil Tincture 1000",
+  "lot": "HT-5521",
+  "rows": [
+   {
+    "test": "CBD",
+    "result": "31.74",
+    "unit": "mg/g",
+    "limit": "",
+    "page": 1
+   },
+   {
+    "test": "CBG",
+    "result": "0.88",
+    "unit": "mg/g",
+    "limit": "",
+    "page": 1
+   },
+   {
+    "test": "CBN",
+    "result": "<LOQ",
+    "unit": "mg/g",
+    "limit": "",
+    "page": 1
+   },
+   {
+    "test": "Delta-9 THC",
+    "result": "ND",
+    "unit": "mg/g",
+    "limit": "",
+    "page": 1
+   }
+  ]
+ },
+ "04-two-pages": {
+  "split": "dev",
+  "note": "",
+  "product": "Daily Immune Gummies",
+  "lot": "DIG 260418",
+  "rows": [
+   {
+    "test": "Vitamin C",
+    "result": "512",
+    "unit": "mg",
+    "limit": "450 - 550 mg",
+    "page": 1
+   },
+   {
+    "test": "Zinc",
+    "result": "11.2",
+    "unit": "mg",
+    "limit": "9 - 13 mg",
+    "page": 1
+   },
+   {
+    "test": "Vitamin D3",
+    "result": "24.6",
+    "unit": "mcg",
+    "limit": "20 - 30 mcg",
+    "page": 1
+   },
+   {
+    "test": "Arsenic",
+    "result": "<0.01",
+    "unit": "ppm",
+    "limit": "≤ 1.0 ppm",
+    "page": 1
+   },
+   {
+    "test": "Lead",
+    "result": "0.03",
+    "unit": "ppm",
+    "limit": "≤ 0.5 ppm",
+    "page": 1
+   },
+   {
+    "test": "Yeast & Mold",
+    "result": "20",
+    "unit": "CFU/g",
+    "limit": "≤ 1,000 CFU/g",
+    "page": 2
+   },
+   {
+    "test": "E. coli",
+    "result": "Absent",
+    "unit": "",
+    "limit": "Absent in 10 g",
+    "page": 2
+   },
+   {
+    "test": "Staph. aureus",
+    "result": "Absent",
+    "unit": "",
+    "limit": "Absent in 10 g",
+    "page": 2
+   }
+  ]
+ },
+ "05-wrapped-rows": {
+  "split": "dev",
+  "note": "",
+  "product": "Marine Collagen Peptides Powder",
+  "lot": "MC-0077-A",
+  "rows": [
+   {
+    "test": "Collagen content (as hydroxyproline, dry basis)",
+    "result": "93.4",
+    "unit": "%",
+    "limit": "Not less than 90.0",
+    "page": 1
+   },
+   {
+    "test": "Loss on drying",
+    "result": "5.2",
+    "unit": "%",
+    "limit": "Not more than 8.0",
+    "page": 1
+   },
+   {
+    "test": "Total aerobic microbial count at 30-35 C",
+    "result": "40",
+    "unit": "CFU/g",
+    "limit": "Not more than 1,000 per gram of product",
+    "page": 1
+   },
+   {
+    "test": "Pseudomonas aeruginosa",
+    "result": "Absent",
+    "unit": "",
+    "limit": "Absent",
+    "page": 1
+   }
+  ]
+ },
+ "06-plain-lines": {
+  "split": "dev",
+  "note": "",
+  "product": "Organic Matcha Powder",
+  "lot": "OM-331",
+  "rows": [
+   {
+    "test": "Lead (Pb)",
+    "result": "0.12",
+    "unit": "ppm",
+    "limit": "0.5 ppm",
+    "page": 1
+   },
+   {
+    "test": "Cadmium (Cd)",
+    "result": "0.03",
+    "unit": "ppm",
+    "limit": "0.3 ppm",
+    "page": 1
+   },
+   {
+    "test": "Caffeine",
+    "result": "31.0",
+    "unit": "mg/g",
+    "limit": "",
+    "page": 1
+   },
+   {
+    "test": "Salmonella",
+    "result": "Not Detected",
+    "unit": "",
+    "limit": "Not Detected in 25 g",
+    "page": 1
+   }
+  ]
+ },
+ "07-doubtful-values": {
+  "split": "dev",
+  "note": "all five rows should be marked for checking",
+  "product": "Greens Superfood Blend",
+  "lot": "GS-1902",
+  "rows": [
+   {
+    "test": "Lead",
+    "result": "120",
+    "unit": "ppb",
+    "limit": "0.5 ppm",
+    "page": 1
+   },
+   {
+    "test": "Arsenic",
+    "result": "0,08",
+    "unit": "ppm",
+    "limit": "1.0 ppm",
+    "page": 1
+   },
+   {
+    "test": "Mercury",
+    "result": "0.02",
+    "unit": "",
+    "limit": "0.3",
+    "page": 1
+   },
+   {
+    "test": "Cadmium",
+    "result": "0.9",
+    "unit": "ppm",
+    "limit": "0.5 ppm",
+    "page": 1
+   },
+   {
+    "test": "Nickel",
+    "result": "Pending",
+    "unit": "",
+    "limit": "5 ppm",
+    "page": 1
+   }
+  ]
+ },
+ "08-scanned-image": {
+  "split": "dev",
+  "note": "image only; the tool should say it cannot read it",
+  "product": "Magnesium Glycinate",
+  "lot": "MG-410",
+  "rows": [
+   {
+    "test": "Lead",
+    "result": "0.02",
+    "unit": "ppm",
+    "limit": "0.5 ppm",
+    "page": 1
+   }
+  ]
+ },
+ "09-two-line-header": {
+  "split": "holdout",
+  "note": "",
+  "product": "Probiotic 50 Billion",
+  "lot": "PB50-0126",
+  "rows": [
+   {
+    "test": "Total viable count",
+    "result": "5.6 x 10^10",
+    "unit": "CFU/capsule",
+    "limit": "NLT 5.0 x 10^10 CFU/capsule",
+    "page": 1
+   },
+   {
+    "test": "Water activity",
+    "result": "0.18",
+    "unit": "aw",
+    "limit": "NMT 0.25 aw",
+    "page": 1
+   },
+   {
+    "test": "Lead",
+    "result": "0.05",
+    "unit": "mcg/serving",
+    "limit": "NMT 0.5 mcg/serving",
+    "page": 1
+   }
+  ]
+ },
+ "10-tight-right-aligned": {
+  "split": "holdout",
+  "note": "",
+  "product": "Green Tea Loose Leaf",
+  "lot": "GT-90-2",
+  "rows": [
+   {
+    "test": "Glyphosate",
+    "result": "<0.010",
+    "unit": "ppm",
+    "limit": "0.10",
+    "page": 1
+   },
+   {
+    "test": "Chlorpyrifos",
+    "result": "<0.010",
+    "unit": "ppm",
+    "limit": "0.20",
+    "page": 1
+   },
+   {
+    "test": "Permethrin",
+    "result": "0.024",
+    "unit": "ppm",
+    "limit": "0.50",
+    "page": 1
+   },
+   {
+    "test": "Malathion",
+    "result": "<0.010",
+    "unit": "ppm",
+    "limit": "0.20",
+    "page": 1
+   },
+   {
+    "test": "Bifenthrin",
+    "result": "0.310",
+    "unit": "ppm",
+    "limit": "0.20",
+    "page": 1
+   },
+   {
+    "test": "Carbaryl",
+    "result": "ND",
+    "unit": "ppm",
+    "limit": "0.50",
+    "page": 1
+   }
+  ]
+ },
+ "11-two-result-columns": {
+  "split": "holdout",
+  "note": "only the per-serving result is in the answer key",
+  "product": "Pre-Workout Citrus",
+  "lot": "PW-7781",
+  "rows": [
+   {
+    "test": "Caffeine",
+    "result": "204",
+    "unit": "mg/serving",
+    "limit": "200 mg",
+    "page": 1
+   },
+   {
+    "test": "Beta-Alanine",
+    "result": "3190",
+    "unit": "mg/serving",
+    "limit": "3200 mg",
+    "page": 1
+   }
+  ]
+ },
+ "12-side-by-side": {
+  "split": "holdout",
+  "note": "",
+  "product": "Cocoa Powder Alkalized",
+  "lot": "CP-118",
+  "rows": [
+   {
+    "test": "Lead",
+    "result": "0.02",
+    "unit": "ppm",
+    "limit": "",
+    "page": 1
+   },
+   {
+    "test": "Arsenic",
+    "result": "0.05",
+    "unit": "ppm",
+    "limit": "",
+    "page": 1
+   },
+   {
+    "test": "Yeast",
+    "result": "<10",
+    "unit": "CFU/g",
+    "limit": "",
+    "page": 1
+   },
+   {
+    "test": "Mold",
+    "result": "<10",
+    "unit": "CFU/g",
+    "limit": "",
+    "page": 1
+   }
+  ]
+ },
+ "13-crowded-top": {
+  "split": "holdout",
+  "note": "",
+  "product": "Turmeric Curcumin 95%",
+  "lot": "TC-0526-9",
+  "rows": [
+   {
+    "test": "Curcuminoids",
+    "result": "95.8",
+    "unit": "%",
+    "limit": "≥ 95.0",
+    "page": 1
+   },
+   {
+    "test": "Bulk density",
+    "result": "0.52",
+    "unit": "g/mL",
+    "limit": "0.4 - 0.7",
+    "page": 1
+   },
+   {
+    "test": "Residual ethanol",
+    "result": "310",
+    "unit": "ppm",
+    "limit": "≤ 5000",
+    "page": 1
+   },
+   {
+    "test": "Identity (HPTLC)",
+    "result": "Matches standard",
+    "unit": "",
+    "limit": "Matches standard",
+    "page": 1
+   }
+  ]
+ },
+ "14-runs-over-page": {
+  "split": "holdout",
+  "note": "",
+  "product": "Daily Multivitamin",
+  "lot": "DM-3390",
+  "rows": [
+   {
+    "test": "Vitamin B1",
+    "result": "1.3",
+    "unit": "mg",
+    "limit": "NLT 1.1 mg",
+    "page": 1
+   },
+   {
+    "test": "Vitamin B2",
+    "result": "2.6",
+    "unit": "mg",
+    "limit": "NLT 2.2 mg",
+    "page": 1
+   },
+   {
+    "test": "Vitamin B3",
+    "result": "3.9",
+    "unit": "mg",
+    "limit": "NLT 3.3 mg",
+    "page": 1
+   },
+   {
+    "test": "Vitamin B5",
+    "result": "6.5",
+    "unit": "mg",
+    "limit": "NLT 5.5 mg",
+    "page": 1
+   },
+   {
+    "test": "Vitamin B6",
+    "result": "7.8",
+    "unit": "mg",
+    "limit": "NLT 6.6 mg",
+    "page": 1
+   },
+   {
+    "test": "Iron",
+    "result": "18.4",
+    "unit": "mg",
+    "limit": "NLT 18.0 mg",
+    "page": 1
+   },
+   {
+    "test": "Copper",
+    "result": "0.92",
+    "unit": "mg",
+    "limit": "NLT 0.9 mg",
+    "page": 1
+   },
+   {
+    "test": "Manganese",
+    "result": "2.4",
+    "unit": "mg",
+    "limit": "NLT 2.3 mg",
+    "page": 2
+   }
+  ]
+ }
+}

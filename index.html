@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lab Report Reader</title>
+  <meta name="description" content="Turn a lab report PDF into a table, with the source line for every value." />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Lab Report Reader</h1>
+    <p>Turns a lab report PDF into a table and shows where on the page each value came from.</p>
+  </header>
+  <main>
+    <section id="pick" aria-label="Choose a file">
+      <label id="drop">
+        <input id="file" type="file" accept="application/pdf,.pdf" />
+        <strong>Choose a PDF</strong><span>or drop it here. The file stays in your browser and is not uploaded.</span>
+      </label>
+      <p id="samples">No PDF at hand? Try a made-up sample: </p>
+    </section>
+    <p id="message" role="status" aria-live="polite"></p>
+    <section id="report" hidden>
+      <div id="summary">
+        <dl>
+          <div><dt>Product</dt><dd id="product"></dd></div>
+          <div><dt>Lot</dt><dd id="lot"></dd></div>
+          <div><dt>Results</dt><dd id="count"></dd></div>
+        </dl>
+        <button id="csv" type="button">Download CSV</button>
+      </div>
+      <ul id="warnings"></ul>
+      <div id="columns">
+        <div id="tablebox" tabindex="0" aria-label="Results table">
+          <table>
+            <thead><tr><th>Test</th><th>Result</th><th>Unit</th><th>Limit</th><th>Page</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <aside>
+          <p id="source"></p>
+          <div id="page"><canvas></canvas><div id="mark" hidden></div></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+<script type="module" src="/src/main.ts"></script>
+</html>
